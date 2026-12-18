@@ -1,0 +1,206 @@
+.story-loading-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: auto;
+  padding: 24px;
+  background:
+    radial-gradient(ellipse at 50% 35%, #382060 0%, transparent 50%),
+    radial-gradient(ellipse at bottom, #201039, transparent 65%),
+    #080611;
+  color: white;
+}
+
+.story-loading-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 650px;
+  text-align: center;
+}
+
+.magic-book-container {
+  position: relative;
+  width: 230px;
+  height: 230px;
+  margin: 0 auto 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.magic-book {
+  position: relative;
+  color: #e7c7ff;
+  filter: drop-shadow(0 0 25px #b66cff);
+}
+
+.book-sparkle {
+  position: absolute;
+  right: -15px;
+  top: -25px;
+  color: #ffe3a1;
+  animation: magicTwinkle 2s infinite;
+}
+
+.magic-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid #b98aff60;
+  box-shadow: 0 0 30px #9333ea30;
+}
+
+.ring-one {
+  width: 175px;
+  height: 175px;
+  border-top: 2px solid #e5c3ff;
+  animation: magicRotate 7s linear infinite;
+}
+
+.ring-two {
+  width: 220px;
+  height: 220px;
+  border-style: dashed;
+  animation: magicRotate 18s linear infinite reverse;
+}
+
+.loading-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 18px;
+  border: 1px solid #a855f750;
+  border-radius: 30px;
+  background: #a855f715;
+  color: #d8b4fe;
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.story-loading-content h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 5vw, 52px);
+  color: #fff0d8;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.story-loading-content h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 5vw, 52px);
+  background: linear-gradient(90deg, #c084fc, #f0abfc, #fde68a);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 0 0 20px;
+}
+
+.loading-description {
+  color: #bcb4ce;
+  font-size: 15px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.loading-description strong {
+  color: #e9d5ff;
+}
+
+.loading-message {
+  color: #d8b4fe;
+  font-size: 15px;
+  margin: 30px 0 15px;
+}
+
+.magic-progress {
+  position: relative;
+  max-width: 400px;
+  height: 6px;
+  margin: auto;
+  background: #ffffff12;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.magic-progress-fill {
+  position: absolute;
+  width: 40%;
+  height: 100%;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #9333ea, #e879f9, #fde68a);
+  box-shadow: 0 0 20px #c084fc;
+  animation: magicProgress 2s ease-in-out infinite;
+}
+
+.loading-note {
+  font-size: 12px;
+  color: #9387a8;
+  margin-top: 18px;
+}
+
+.story-loading-particles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.story-loading-particles span {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: 4px;
+  height: 4px;
+  background: #d8b4fe;
+  border-radius: 50%;
+  box-shadow: 0 0 12px #c084fc;
+  animation: magicTwinkle 3s ease-in-out infinite;
+  animation-delay: var(--delay);
+}
+
+@keyframes magicRotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes magicTwinkle {
+  0%, 100% {
+    opacity: 0.2;
+    transform: scale(0.6);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.4);
+  }
+}
+
+@keyframes magicProgress {
+  from {
+    left: -40%;
+  }
+  to {
+    left: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .magic-book-container {
+    transform: scale(0.8);
+    margin-bottom: 0;
+  }
+
+  .loading-description {
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .story-loading-screen * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

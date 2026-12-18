@@ -1,0 +1,197 @@
+.ms-footer {
+  position: relative;
+  background:
+    radial-gradient(ellipse at 12% 0%, #302044, transparent 53%), #0a0916;
+  color: #c8bfd9;
+  font:
+    15px/1.5 system-ui,
+    sans-serif;
+  padding: 0 clamp(20px, 5vw, 76px);
+}
+.ms-footer::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #9668bf,
+    #ffdb92,
+    #9668bf,
+    transparent
+  );
+  box-shadow: 0 0 15px #f9ca7855;
+}
+.ms-footer .msf-inner {
+  max-width: 1200px;
+  margin: auto;
+}
+.ms-footer .msf-grid {
+  display: grid;
+  grid-template-columns: 1.55fr 0.8fr 1.4fr 0.8fr;
+  gap: 32px;
+  padding: 60px 0 44px;
+}
+.ms-footer a,
+.ms-footer button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  color: inherit;
+  transition:
+    color 0.2s,
+    background 0.2s;
+}
+.ms-footer nav {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+.ms-footer nav a {
+  min-height: 36px;
+}
+.ms-footer h3 {
+  font:
+    600 21px/1.4 Georgia,
+    serif;
+  color: #fff0db;
+  margin: 0 0 12px;
+}
+.ms-footer .msf-worlds {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2px 24px;
+}
+.ms-footer .msf-logo {
+  font:
+    600 29px Georgia,
+    serif;
+  color: #fff1dc;
+  gap: 11px;
+}
+.ms-footer .msf-logo svg {
+  color: #c4a3ff;
+}
+.ms-footer .msf-logo em,
+.ms-footer .msf-create {
+  color: #ffda98;
+}
+.ms-footer p {
+  margin: 14px 0 23px;
+  max-width: 26ch;
+  line-height: 1.7;
+}
+.ms-footer .msf-social {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.ms-footer .msf-social a,
+.ms-footer button {
+  border: 1px solid #dabcff38;
+  border-radius: 12px;
+  background: #ffffff07;
+  min-height: 42px;
+  padding: 0 13px;
+  font-size: 14px;
+}
+.ms-footer strong {
+  display: inline-grid;
+  place-items: center;
+  background: #ded2f4;
+  color: #231b32;
+  border-radius: 3px;
+  width: 17px;
+  height: 17px;
+  font: 900 15px/17px Arial;
+}
+.ms-footer .msf-bottom {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  border-top: 1px solid #f1dafa24;
+  padding: 22px 0;
+  color: #bcb2cf;
+  font-size: 14px;
+}
+.ms-footer .msf-bottom span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.ms-footer .msf-bottom span:first-child {
+  margin-right: auto;
+}
+.ms-footer .msf-bottom span svg {
+  color: #ed91b5;
+}
+.ms-footer button {
+  cursor: pointer;
+  color: #ffda98;
+  justify-content: center;
+  width: 42px;
+  padding: 0;
+  border-radius: 50%;
+}
+.ms-footer a:hover,
+.ms-footer button:hover {
+  color: #ffe2af;
+}
+.ms-footer button:hover,
+.ms-footer .msf-social a:hover {
+  background: #4c335a;
+}
+.ms-footer :focus-visible {
+  outline: 2px solid #ffda98;
+  outline-offset: 4px;
+}
+@media (max-width: 970px) {
+  .ms-footer .msf-grid {
+    grid-template-columns: 1.4fr 1fr;
+    gap: 28px;
+  }
+  .ms-footer .msf-bottom {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 620px) {
+  .ms-footer .msf-grid {
+    grid-template-columns: 1fr 1.1fr;
+    padding: 36px 0 25px;
+    gap: 25px 12px;
+  }
+  .ms-footer .msf-brand,
+  .ms-footer nav:nth-child(3) {
+    grid-column: 1/-1;
+  }
+  .ms-footer nav:nth-child(3) {
+    grid-row: 3;
+  }
+  .ms-footer .msf-worlds {
+    width: 100%;
+    gap: 0 12px;
+    grid-template-columns: 1fr 1.1fr;
+  }
+  .ms-footer nav a {
+    min-height: 42px;
+  }
+  .ms-footer .msf-bottom {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    font-size: 12px;
+  }
+  .ms-footer button {
+    grid-column: 2;
+    grid-row: 1/3;
+  }
+  .ms-footer p {
+    max-width: none;
+  }
+  .ms-footer h3 {
+    font-size: 19px;
+  }
+}

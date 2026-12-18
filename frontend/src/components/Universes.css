@@ -1,0 +1,255 @@
+.ms-worlds {
+  scroll-margin-top: 80px;
+  background:
+    radial-gradient(ellipse at 50% 15%, #291a46, transparent 67%), #090916;
+  padding: clamp(20px, 4vw, 60px) clamp(14px, 4vw, 72px);
+  color: #fff;
+}
+.ms-worlds * {
+  box-sizing: border-box;
+}
+.ms-worlds .mw-shell {
+  max-width: 1376px;
+  margin: auto;
+}
+.ms-worlds .mw-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  text-align: center;
+  border-radius: 24px;
+  border: 1px solid #edc68d50;
+  background: radial-gradient(ellipse, #442852, #100b1a 70%);
+  padding: clamp(50px, 6vw, 90px) 20px;
+}
+.ms-worlds .mw-scene,
+.ms-worlds .mw-paint {
+  position: absolute;
+  top: 0;
+  background-image: url("./universes.png");
+  background-size: 400% 200%;
+  background-position: var(--ux) var(--uy);
+  background-repeat: no-repeat;
+  aspect-ratio: 1/2;
+}
+.ms-worlds .mw-scene {
+  width: 29%;
+  z-index: -2;
+  mask-image: linear-gradient(90deg, #000 5%, transparent 100%);
+  opacity: 0.85;
+}
+.ms-worlds .mw-s0 {
+  left: -1%;
+  top: -15%;
+}
+.ms-worlds .mw-s1 {
+  left: 13%;
+  opacity: 0.4;
+  mask-image: linear-gradient(90deg, transparent, #000 40%, transparent);
+}
+.ms-worlds .mw-s2 {
+  right: 13%;
+  opacity: 0.42;
+  transform: scaleX(-1);
+  mask-image: linear-gradient(90deg, transparent, #000 42%, transparent);
+}
+.ms-worlds .mw-s3 {
+  right: -1%;
+  transform: scaleX(-1);
+  top: -18%;
+}
+.ms-worlds .mw-hero:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(transparent 52%, #0b071aea),
+    radial-gradient(ellipse, #13091f9c, transparent 75%);
+  z-index: -1;
+}
+.ms-worlds .mw-kicker {
+  font: 600 11px/1.6 system-ui;
+  text-transform: uppercase;
+  color: #ffe2ac;
+  letter-spacing: 0.23em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+}
+.ms-worlds h2 {
+  font:
+    500 clamp(35px, 5.2vw, 78px)/1.08 Georgia,
+    serif;
+  color: #fff6de;
+  margin: 16px 0;
+  text-shadow: 0 3px 18px #120418;
+}
+.ms-worlds em {
+  color: #ffd890;
+}
+.ms-worlds p {
+  margin: 0;
+  font: 15px/1.55 system-ui;
+  color: #e0d7ed;
+}
+.ms-worlds .mw-list {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+  perspective: 1400px;
+}
+.ms-worlds .mw-card {
+  display: block;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 15px;
+  aspect-ratio: 1/2;
+  text-decoration: none;
+  border: 1px solid #edd2ff47;
+  transition:
+    transform 0.35s,
+    border-color 0.35s,
+    box-shadow 0.35s;
+  transform: perspective(750px);
+}
+.ms-worlds .mw-paint {
+  width: 103%;
+  left: -1.5%;
+  top: -1%;
+  transition: transform 0.65s;
+  z-index: -2;
+}
+.ms-worlds .mw-card:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    transparent 32%,
+    #09071480 49%,
+    #090714f5 75%,
+    #090714
+  );
+}
+.ms-worlds .mw-number {
+  position: absolute;
+  left: 9px;
+  top: 9px;
+  background: #100d22aa;
+  backdrop-filter: blur(10px);
+  border: 1px solid #ffffff42;
+  border-radius: 8px;
+  font: 12px Georgia;
+  color: white;
+  padding: 5px 7px;
+}
+.ms-worlds .mw-info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: clamp(10px, 1vw, 17px);
+}
+.ms-worlds h3 {
+  font:
+    600 clamp(19px, 1.5vw, 24px)/1.2 Georgia,
+    serif;
+  color: #fff6e4;
+  margin: 0 0 6px;
+}
+.ms-worlds .mw-info p {
+  font-size: 13px;
+  min-height: 3.1em;
+}
+.ms-worlds .mw-go {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font: 600 12px system-ui;
+  color: var(--tint);
+  border-top: 1px solid #ffffff29;
+  margin-top: 10px;
+  padding-top: 10px;
+}
+.ms-worlds .mw-go svg {
+  transition: transform 0.35s;
+}
+.ms-worlds .mw-card:focus-visible {
+  outline: 3px solid #ffda91;
+  outline-offset: 3px;
+}
+@media (hover: hover) {
+  .ms-worlds .mw-card:hover {
+    border-color: var(--tint);
+    transform: perspective(750px) translateY(-6px) rotateY(-5deg);
+    box-shadow:
+      0 8px 28px #aa72ff40,
+      0 0 10px #fed99142;
+  }
+  .ms-worlds .mw-card:hover .mw-paint {
+    transform: scale(1.07);
+  }
+  .ms-worlds .mw-card:hover svg {
+    transform: translate(2px, -2px);
+  }
+}
+@media (max-width: 1279px) {
+  .ms-worlds .mw-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .ms-worlds .mw-card {
+    aspect-ratio: 0.72;
+  }
+  .ms-worlds .mw-card:after {
+    background: linear-gradient(transparent 18%, #090714ef 73%, #090714);
+  }
+}
+@media (max-width: 760px) {
+  .ms-worlds .mw-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ms-worlds .mw-card {
+    aspect-ratio: 0.61;
+  }
+  .ms-worlds .mw-kicker {
+    font-size: 9px;
+    letter-spacing: 0.13em;
+  }
+  .ms-worlds .mw-scene {
+    width: 49%;
+    opacity: 0.5;
+  }
+  .ms-worlds .mw-s1,
+  .ms-worlds .mw-s2 {
+    display: none;
+  }
+  .ms-worlds .mw-hero {
+    padding: 39px 12px;
+  }
+  .ms-worlds .mw-info p {
+    font-size: 12px;
+  }
+  .ms-worlds .mw-go {
+    font-size: 11px;
+  }
+}
+@media (max-width: 360px) {
+  .ms-worlds .mw-card {
+    aspect-ratio: 0.5;
+  }
+  .ms-worlds .mw-go svg {
+    width: 13px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ms-worlds * {
+    transition: none !important;
+  }
+  .ms-worlds .mw-card:hover,
+  .ms-worlds .mw-card:hover .mw-paint {
+    transform: none;
+  }
+}

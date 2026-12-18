@@ -1,0 +1,170 @@
+.eu-page {
+  container-type: inline-size;
+  margin-top: 20px;
+  color: white;
+}
+.eu-banner {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  min-height: clamp(180px, 17cqw, 340px);
+  padding: 2.5% 3.2%;
+  border-radius: 24px;
+  border: 2px solid #d277ff;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #201239;
+  box-shadow: 0 0 23px #b544fa29;
+  text-shadow: 0 2px 9px #100925;
+}
+.eu-page .eu-banner img.eu-sky {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center 52%;
+}
+.eu-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #0c062cb3, transparent 65%);
+}
+.eu-banner :is(p,h1,span), .eu-card :is(h2,.eu-action) {
+  position: relative;
+  z-index: 2;
+}
+.eu-banner p {
+  font-size: clamp(10px, 1.1cqw, 16px);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .32em;
+  color: #f3baff;
+}
+.eu-banner h1 {
+  font-size: clamp(31px, 3.85cqw, 68px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -.045em;
+}
+.eu-banner span {
+  font-size: clamp(15px, 1.6cqw, 24px);
+  color: #efdbff;
+}
+.eu-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0,1fr));
+  gap: clamp(12px, 1.15cqw, 24px);
+  margin-top: clamp(16px, 1.65cqw, 28px);
+}
+.eu-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 9px;
+  aspect-ratio: 1.13;
+  min-height: 195px;
+  padding: 5.5% 7%;
+  color: #fff;
+  text-decoration: none;
+  border: 1px solid #d982ff;
+  border-radius: 19px;
+  background: #211332;
+  box-shadow: 0 5px 16px #05031266;
+  transition: transform .24s ease, box-shadow .24s ease;
+}
+/* A square layer maps each card to one tile, even on narrow screens. */
+.eu-picture {
+  position: absolute;
+  top: -1%;
+  left: -1%;
+  width: 102%;
+  aspect-ratio: 1;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  transition: transform .55s ease;
+}
+.eu-page .eu-card .eu-picture > img {
+  position: absolute;
+  display: block;
+  width: 400%;
+  height: 200%;
+  max-width: none;
+  max-height: none;
+  object-fit: fill;
+}
+.eu-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(transparent 38%, #1208214d 53%, #1a0d30ed 80%, #1b0b2c);
+}
+.eu-page .eu-card h2 {
+  font-weight: 800;
+  font-size: clamp(20px, 2.1cqw, 36px);
+  line-height: 1.1;
+  color: white;
+  letter-spacing: -.035em;
+  text-shadow: 0 2px 8px #080214;
+}
+.eu-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 36px;
+  width: min(100%, 190px);
+  border: 1px solid #df97ff;
+  border-radius: 10px;
+  font-size: clamp(13px, 1.16cqw, 18px);
+  font-weight: 600;
+  background: #190c2ab3;
+}
+.eu-card:is(:hover,:focus-visible) {
+  transform: translateY(-4px);
+  box-shadow: 0 7px 26px #ba49ff55;
+}
+.eu-card:is(:hover,:focus-visible) .eu-picture { transform: scale(1.055); }
+.eu-card:is(:hover,:focus-visible) .eu-action {
+  background: linear-gradient(110deg, #7435ce, #a02ad1);
+}
+@container (max-width: 850px) {
+  .eu-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .eu-page .eu-banner img.eu-sky { object-position: 62% center; }
+}
+@container (max-width: 520px) {
+  .eu-banner {
+    min-height: 235px;
+    padding: 20px 15px;
+    justify-content: flex-start;
+    background: #110927;
+  }
+  .eu-page .eu-banner img.eu-sky {
+    top: auto;
+    height: 170px;
+    object-position: right bottom;
+  }
+  .eu-banner::after {
+    background: linear-gradient(#110927 34%, transparent 74%);
+  }
+  .eu-card { min-height: 172px; border-radius: 14px; }
+  .eu-page .eu-card h2 { font-size: 18px; }
+  .eu-action { font-size: 12px; gap: 5px; }
+}
+@container (max-width: 335px) {
+  .eu-grid { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .eu-page .eu-card, .eu-page .eu-picture { transition: none; transform: none; }
+}

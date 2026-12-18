@@ -1,0 +1,132 @@
+.ms-journey {
+  scroll-margin-top: 80px;
+  text-align: center;
+  color: #fff2dd;
+  padding: clamp(50px, 7vw, 100px) clamp(18px, 5vw, 72px);
+  background:
+    radial-gradient(ellipse at 50% 40%, #302044 0, transparent 72%), #0a0917;
+}
+.ms-journey h2 {
+  font:
+    500 clamp(39px, 5vw, 62px)/1.15 Georgia,
+    serif;
+  margin: 0;
+}
+.ms-journey em {
+  color: #f1ce94;
+}
+.ms-journey ol {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 0;
+  margin: 52px auto 42px;
+  max-width: 1200px;
+  list-style: none;
+}
+.ms-journey li {
+  position: relative;
+  padding: 0 16px;
+  min-width: 0;
+}
+.ms-journey li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 39px;
+  left: calc(50% + 54px);
+  width: calc(100% - 108px);
+  height: 1px;
+  background: linear-gradient(90deg, #79608d, #f3c784, #79608d);
+}
+.ms-journey .mj-orb {
+  display: grid;
+  place-items: center;
+  width: 78px;
+  height: 78px;
+  border: 1px solid #dbb77c;
+  border-radius: 50%;
+  margin: 0 auto 24px;
+  color: #ffe0aa;
+  background: radial-gradient(circle at 30% 20%, #583873, #1e1634 85%);
+  box-shadow:
+    0 0 0 5px #d8aaff10,
+    0 0 40px #b075fd26,
+    inset 0 0 0 5px #16092250;
+}
+.ms-journey h3 {
+  font:
+    600 clamp(21px, 1.7vw, 25px)/1.25 Georgia,
+    serif;
+  margin: 0 0 10px;
+}
+.ms-journey p {
+  font:
+    15px/1.65 system-ui,
+    sans-serif;
+  color: #d0c5df;
+  margin: 0 auto;
+  max-width: 32ch;
+}
+.ms-journey a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: #ffe0ac;
+  color: #2b1839;
+  font:
+    650 15px system-ui,
+    sans-serif;
+  border-radius: 100px;
+  padding: 15px 25px;
+  text-decoration: none;
+}
+.ms-journey a:hover {
+  background: #ffedcc;
+}
+.ms-journey a:focus-visible {
+  outline: 3px solid #cda6ff;
+  outline-offset: 5px;
+}
+@media (max-width: 1000px) {
+  .ms-journey ol {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 36px;
+  }
+  .ms-journey li:nth-child(2)::after {
+    display: none;
+  }
+}
+@media (max-width: 620px) {
+  .ms-journey ol {
+    grid-template-columns: 1fr;
+    max-width: 440px;
+    margin: 36px auto;
+    row-gap: 28px;
+  }
+  .ms-journey li {
+    display: flex;
+    gap: 18px;
+    text-align: left;
+    padding: 0;
+  }
+  .ms-journey .mj-orb {
+    width: 52px;
+    height: 52px;
+    flex: none;
+    margin: 0;
+  }
+  .ms-journey svg {
+    max-width: 24px;
+  }
+  .ms-journey li:not(:last-child)::after {
+    display: block;
+    top: 63px;
+    left: 26px;
+    height: calc(100% - 46px);
+    width: 1px;
+    background: #9877b1;
+  }
+  .ms-journey p {
+    font-size: 14px;
+    max-width: none;
+  }
+}

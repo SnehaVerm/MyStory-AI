@@ -1,0 +1,23 @@
+.ms-studio{background:radial-gradient(ellipse at 80% 18%,#272347,transparent 52%),#0b0b19;color:#f3f1ff}
+.ms-studio h1{font:700 clamp(34px,5vw,54px)/1.1 Georgia,serif;color:#fff2dc}
+.ms-studio h1 span{color:#c2adff}
+.ms-studio h2:not(.text-xs){font-size:23px;font-weight:650;letter-spacing:-.025em}
+.ms-studio .studio-panel{background:#191a30e8;border:1px solid #ffffff16;border-radius:20px;box-shadow:0 18px 48px #05051a35}
+.ms-studio .studio-side .studio-panel{padding:16px}
+.ms-studio .studio-caption{background:linear-gradient(#14142c,#101021);overflow-wrap:anywhere}
+.ms-studio .studio-art{aspect-ratio:1;object-fit:cover;display:block;height:auto;width:100%}
+.ms-studio .character-card{position:relative;display:block;overflow:hidden;border:2px solid #ffffff16;border-radius:13px;cursor:pointer;transition:transform .2s,border-color .2s}
+.ms-studio .character-card:hover{transform:translateY(-3px);border-color:#a09ade}
+.ms-studio .character-card.selected{border-color:#d5adff;box-shadow:0 0 16px #ac61ff88}
+.ms-studio .character-selected-icon{position:absolute;right:7px;top:7px;background:#e5ceff;color:#271724;border-radius:50%;padding:3px}
+.ms-studio .character-nameplate{position:absolute;bottom:0;width:100%;padding:24px 0 9px;background:linear-gradient(transparent,#07081bf5)}
+.ms-studio .character-nameplate-inner{display:flex;align-items:center;justify-content:center;gap:5px;font-size:clamp(11px,1.2vw,14px);font-weight:600}
+.ms-studio .character-nameplate svg{width:15px;height:15px}
+.ms-studio .selected .character-nameplate{color:#e5ceff}
+.ms-studio :is(input:not([type=checkbox],[type=file]),textarea,select){min-width:0;background:#0f1022;border-color:#ffffff25;color-scheme:dark}
+.ms-studio :is(button,input,textarea,select):focus-visible{outline:2px solid #c4afff;outline-offset:2px}
+.ms-studio button[hidden]{display:none}
+.ms-studio button:not(:disabled){cursor:pointer}
+.ms-studio .studio-loading{position:fixed;inset:0;z-index:90;display:flex;align-items:center;justify-content:center;gap:14px;background:#080818e8;backdrop-filter:blur(10px);font:24px Georgia;color:#ffedcd}
+@media(min-width:1024px){.ms-studio .studio-side{max-height:calc(100dvh - 48px);overflow:auto;scrollbar-width:thin}}
+@media(max-width:1023px){.ms-studio .studio-side .studio-panel{max-width:440px;margin:auto}.ms-studio .studio-side .studio-art,.ms-studio .studio-side img{width:48%;margin:auto;border-radius:12px}.ms-studio .studio-side .studio-caption{padding:10px}.ms-studio .studio-caption p.text-sm{display:none}}
