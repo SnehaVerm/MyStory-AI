@@ -10,7 +10,7 @@
 .mdash button:disabled{opacity:.55}
 .md-side{position:sticky;top:0;height:100dvh;overflow:auto;scrollbar-width:thin;scrollbar-color:#543475 transparent;background:linear-gradient(#150f24,#0c0915);padding:22px 16px;display:flex;flex-direction:column;gap:6px;border-right:var(--line)}
 .md-side button{padding:13px;color:#dfd6f3;border-radius:12px;font-size:14px;white-space:nowrap}
-.md-side .md-brand{font-size:clamp(19px,1.38vw,25px);font-weight:850;color:white;gap:6px;letter-spacing:-1px}
+.md-side .md-brand{font-size:clamp(19px,1.38vw,25px);font-weight:400;color:white;gap:6px;letter-spacing:-1px}
 .md-brand svg,.md-stats svg,.md-tools svg,.md-meta svg{color:#d598ff;flex:none}
 .md-brand span{color:#ea8af4}
 .md-profile,.md-stats>div,.md-tools label{border:var(--line);background:linear-gradient(115deg,#311e4b80,#1c152caa);border-radius:13px;padding:14px}

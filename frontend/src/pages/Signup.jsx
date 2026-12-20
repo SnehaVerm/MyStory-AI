@@ -69,7 +69,7 @@ export default function Signup() {
   return (
     <main className="min-h-screen flex items-center justify-center px-5 py-12 text-white bg-[radial-gradient(ellipse_at_center,#29134b,#080611_75%)]">
       <section className="w-full max-w-md bg-white/5 border border-white/10 rounded-3xl p-7 backdrop-blur-xl">
-        <Link to="/" className="flex justify-center items-center gap-2 mb-7 text-2xl font-bold">
+        <Link to="/" className="flex justify-center items-center gap-2 mb-7 text-2xl font-normal">
           {pending ? <MailCheck className="text-purple-300"/> : <BookOpen className="text-purple-300"/>}
           MyStory AI
         </Link>

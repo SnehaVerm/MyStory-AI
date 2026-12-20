@@ -92,7 +92,7 @@ export default function Login() {
             />
           </div>
 
-          <h1 className="text-3xl font-bold tracking-tight">
+          <h1 className="text-3xl font-normal tracking-tight">
             MyStory
             <span className="text-purple-400">AI</span>
           </h1>
