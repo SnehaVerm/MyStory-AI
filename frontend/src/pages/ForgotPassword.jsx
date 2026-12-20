@@ -214,9 +214,8 @@ export default function ForgotPassword() {
         {/* Heading */}
 
         <h2
-          className="text-3xl sm:text-4xl font-bold
+          className="font-display text-2xl sm:text-3xl font-bold text-balance
           text-center text-[#fff2dc]"
-          style={{ fontFamily: "Georgia, serif" }}
         >
           {done
             ? "Password Updated!"

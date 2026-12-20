@@ -101,11 +101,8 @@ export default function Login() {
         {/* Heading */}
 
         <h2
-          className="text-4xl sm:text-[42px]
+          className="font-display text-[clamp(1.5rem,6vw,2.125rem)] leading-tight
           font-bold text-center text-[#fff2dc]"
-          style={{
-            fontFamily: "Georgia, serif",
-          }}
         >
           Welcome Back
         </h2>

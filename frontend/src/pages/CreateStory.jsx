@@ -307,8 +307,7 @@ export default function CreateStory() {
                     </p>
 
                     <h3
-                      className="text-3xl font-bold text-[#fff0d8] mt-2"
-                      style={{ fontFamily: "Georgia, serif" }}
+                      className="font-story text-3xl font-semibold text-[#fff0d8] mt-2"
                     >
                       {form.name.trim() || selectedCharacter.name}
                     </h3>

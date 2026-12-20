@@ -4,8 +4,7 @@
     radial-gradient(ellipse at 12% 0%, #302044, transparent 53%), #0a0916;
   color: #c8bfd9;
   font:
-    15px/1.5 system-ui,
-    sans-serif;
+    15px/1.5 var(--font-sans);
   padding: 0 clamp(20px, 5vw, 76px);
 }
 .ms-footer::before {
@@ -55,8 +54,7 @@
 }
 .ms-footer h3 {
   font:
-    600 21px/1.4 Georgia,
-    serif;
+    600 21px/1.4 var(--font-story);
   color: #fff0db;
   margin: 0 0 12px;
 }
@@ -67,8 +65,7 @@
 }
 .ms-footer .msf-logo {
   font:
-    600 29px Georgia,
-    serif;
+    600 29px var(--font-story);
   color: #fff1dc;
   gap: 11px;
 }

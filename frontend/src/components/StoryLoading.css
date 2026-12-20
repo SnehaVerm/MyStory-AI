@@ -82,7 +82,7 @@
 }
 
 .story-loading-content h1 {
-  font-family: Georgia, serif;
+  font-family: var(--font-story);
   font-size: clamp(30px, 5vw, 52px);
   color: #fff0d8;
   line-height: 1.2;
@@ -90,7 +90,7 @@
 }
 
 .story-loading-content h2 {
-  font-family: Georgia, serif;
+  font-family: var(--font-story);
   font-size: clamp(30px, 5vw, 52px);
   background: linear-gradient(90deg, #c084fc, #f0abfc, #fde68a);
   background-clip: text;

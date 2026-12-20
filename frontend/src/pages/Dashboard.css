@@ -1,4 +1,4 @@
-.mdash{--line:1px solid #bc81ff45;display:grid;grid-template-columns:clamp(230px,17vw,300px) minmax(0,1fr);background:radial-gradient(ellipse at 85% 0,#26113c,transparent 55%),#090713;color:#fcf9ff;min-height:100dvh;font:15px/1.45 Outfit,system-ui,sans-serif}
+.mdash{--line:1px solid #bc81ff45;display:grid;grid-template-columns:clamp(230px,17vw,300px) minmax(0,1fr);background:radial-gradient(ellipse at 85% 0,#26113c,transparent 55%),#090713;color:#fcf9ff;min-height:100dvh;font:15px/1.45 var(--font-sans)}
 .mdash *{box-sizing:border-box}
 .mdash :is(h1,h2,h3,p){margin:0}
 .mdash :is(button,select,summary){cursor:pointer}
@@ -32,8 +32,8 @@
 .md-intro,.md-finish,.md-card{border:1px solid #c87afa;border-radius:23px;box-shadow:0 0 18px #af42ff18;overflow:hidden}
 .md-intro,.md-finish{display:flex;flex-direction:column;justify-content:center;text-shadow:0 2px 12px #09041f}
 .md-intro{margin-top:20px;background:#0c0d35;min-height:clamp(190px,17vw,380px);padding:3%;overflow-wrap:anywhere}
-.md-intro h1,.md-finish h3,.md-heading h2,.md-card h3{font-weight:800;letter-spacing:-.04em;line-height:1.15;color:white}
-.md-intro h1{font-size:clamp(29px,3.25vw,68px);margin:12px 0;max-width:58%}
+.md-intro h1,.md-finish h3,.md-heading h2,.md-card h3{font-weight:700;letter-spacing:-.02em;line-height:1.25;color:white}
+.md-intro h1{font-family:var(--font-display);overflow-wrap:anywhere;font-size:clamp(24px,2.7vw,56px);margin:12px 0;max-width:58%}
 .md-intro span,.md-finish>span{color:#e6d2fa;font-size:clamp(16px,1.3vw,24px)}
 .md-heading{margin:23px 0 18px}
 .md-heading h2{font-size:clamp(22px,2vw,40px)}

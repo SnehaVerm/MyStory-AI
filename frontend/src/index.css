@@ -1,5 +1,11 @@
 @import "tailwindcss";
 
+@theme {
+  --font-sans: "Poppins", system-ui, sans-serif;
+  --font-display: "Cinzel", Georgia, serif;
+  --font-story: "Lora", Georgia, serif;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -8,7 +14,7 @@ body {
   margin: 0;
   background-color: #080611;
   color: #ffffff;
-  font-family: Arial, sans-serif;
+  font-family: var(--font-sans);
 }
 
 html {

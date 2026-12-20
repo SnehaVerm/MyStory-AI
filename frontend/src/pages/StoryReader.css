@@ -8,8 +8,7 @@
   background:
     radial-gradient(ellipse at top, #322146, transparent 70%), #0e0a19;
   font:
-    14px/1.5 system-ui,
-    sans-serif;
+    14px/1.5 var(--font-sans);
   padding: 20px clamp(10px, 3vw, 45px) 45px;
   overflow-wrap: anywhere;
   color-scheme: dark;
@@ -53,7 +52,7 @@
   color: inherit;
   cursor: pointer;
   border-radius: 12px;
-  font: 500 14px system-ui;
+  font: 500 14px var(--font-sans);
   min-height: 42px;
 }
 .msr :is(button, select) {
@@ -95,13 +94,12 @@
   display: block;
   color: #d8b9f4;
   letter-spacing: 0.26em;
-  font: 600 11px/1.7 system-ui;
+  font: 600 11px/1.7 var(--font-sans);
   text-transform: uppercase;
 }
 .msr h1 {
   font:
-    normal clamp(28px, 4vw, 46px)/1.2 Georgia,
-    serif;
+    600 clamp(28px, 4vw, 46px)/1.2 var(--font-story);
   color: #fff1d8;
   margin: 6px 0;
 }
@@ -194,8 +192,7 @@
 }
 .msr h2 {
   font:
-    italic 500 clamp(30px, 3.6vw, 50px)/1.13 Georgia,
-    serif;
+    italic 500 clamp(30px, 3.6vw, 50px)/1.13 var(--font-story);
   margin: 13px 0;
   max-width: 100%;
 }
@@ -220,8 +217,8 @@
 }
 .msr article p {
   font:
-    clamp(18px, 1.55vw, 22px)/1.7 Georgia,
-    serif;
+    clamp(18px, 1.55vw, 22px)/1.7 var(--font-story);
+  overflow-wrap: anywhere;
   text-align: left;
   white-space: pre-wrap;
   margin: 0;
@@ -229,7 +226,7 @@
 }
 .msr article p:lang(en):first-letter {
   float: left;
-  font: 3.3em/0.95 Georgia;
+  font: 3.3em/0.95 var(--font-story);
   color: var(--gold);
   padding-right: 6px;
 }

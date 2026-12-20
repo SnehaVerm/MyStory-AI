@@ -17,9 +17,8 @@
   margin-bottom: clamp(28px, 4vw, 48px);
 }
 .ms-features h2 {
-  font:
-    500 clamp(34px, 5vw, 62px)/1.12 Georgia,
-    serif;
+  font: 600 clamp(27px, 4.2vw, 54px)/1.2 var(--font-display);
+  text-wrap: balance;
   color: #fff3df;
   margin: 0 0 12px;
 }
@@ -29,8 +28,7 @@
 .ms-features .mf-header p {
   color: #cfc3dd;
   font:
-    15px/1.65 system-ui,
-    sans-serif;
+    15px/1.65 var(--font-sans);
   margin: 0;
 }
 .ms-features .mf-grid {
@@ -95,15 +93,13 @@
 }
 .ms-features h3 {
   font:
-    600 23px/1.22 Georgia,
-    serif;
+    600 23px/1.22 var(--font-story);
   color: #fff3e0;
   margin: 0 0 9px;
 }
 .ms-features .mf-content p {
   font:
-    14px/1.65 system-ui,
-    sans-serif;
+    14px/1.65 var(--font-sans);
   color: #d1c9e0;
   margin: 0;
 }

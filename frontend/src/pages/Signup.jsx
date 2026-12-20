@@ -73,7 +73,7 @@ export default function Signup() {
           {pending ? <MailCheck className="text-purple-300"/> : <BookOpen className="text-purple-300"/>}
           MyStory AI
         </Link>
-        <h1 className="text-3xl font-bold text-center">{pending ? "Verify your email" : "Begin Your Adventure"}</h1>
+        <h1 className="font-display text-2xl sm:text-3xl font-bold text-center text-balance">{pending ? "Verify your email" : "Begin Your Adventure"}</h1>
         <p role="status" className="text-center text-gray-300 mt-3 mb-7 break-words">
           {pending ? "Enter the 6-digit code sent to " + form.email + ". It expires in " + pending.minutes + " minutes."
             : "Create your account and enter a new universe."}

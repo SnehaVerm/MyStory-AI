@@ -1,4 +1,4 @@
-.sw-nav,.sw-hero,.sw-perks{font-family:Arial,sans-serif;color:white;box-sizing:border-box;text-align:left}
+.sw-nav,.sw-hero,.sw-perks{font-family:var(--font-sans);color:white;box-sizing:border-box;text-align:left}
 .sw-nav a,.sw-hero a{color:inherit;text-decoration:none}
 .sw-nav{position:fixed;inset:0 0 auto;z-index:50;height:clamp(68px,5.62vw,100px);display:flex;align-items:center;justify-content:space-between;padding:0 3.5% 0 4.8%;background:linear-gradient(115deg,#0b0b20,#0c0e27);border-bottom:1px solid #ffffff25;font-size:clamp(15px,1.22vw,22px)}
 .sw-logo,.sw-pages,.sw-account,.sw-actions,.sw-actions a,.sw-account a{display:flex;align-items:center}
@@ -7,7 +7,7 @@
 .sw-logo svg,.sw-logo b,.sw-perks svg{color:#ae76ff}
 .sw-nav button{display:none}
 #sw-links{display:contents}
-.sw-pages{position:absolute;left:50.8%;transform:translateX(-50%);gap:3.5vw}
+.sw-pages{position:absolute;left:47%;transform:translateX(-50%);gap:2.5vw}
 .sw-pages a{position:relative;white-space:nowrap}
 .sw-pages a:is(:hover,[aria-current])::after{content:"";position:absolute;inset:auto 0 -.65em;height:3px;background:#e466ff;border-radius:3px}
 .sw-account{gap:.8em}
@@ -17,15 +17,15 @@
 .sw-copy{font-size:min(1vw,1.83vh);text-shadow:0 2px 8px #050417}
 .sw-copy p,.sw-copy h1{margin:0}
 .sw-copy .sw-intro{font-size:2.15em;color:#e7d1ff;letter-spacing:.145em;margin-left:.38em;font-weight:500;line-height:1.2}
-.sw-copy h1{font:bold 5.78em/.92 "Times New Roman",serif;color:#fff5df;letter-spacing:-.055em;position:relative;margin:.1em 0 .38em .13em;width:max-content;white-space:nowrap;text-shadow:0 0 .12em #fd9c6555;isolation:isolate}
+.sw-copy h1{font:700 5.18em/1.04 var(--font-display);color:#fff5df;letter-spacing:-.018em;position:relative;margin:.1em 0 .38em .13em;width:max-content;white-space:nowrap;text-shadow:0 0 .12em #fd9c6555;isolation:isolate}
 .sw-copy h1::before{content:"";position:absolute;left:-.29em;top:.12em;bottom:.12em;width:3px;background:#eb9cff;box-shadow:0 0 10px 2px #922fff}
 .sw-copy h1 span{background:linear-gradient(165deg,#fff5ff 10%,#c99aff 82%);background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 0 5px #9d3aff99)}
 .sw-copy h1 i{position:absolute;color:#fffbd9;left:81%;top:13%;font:normal .46em/1 Georgia;z-index:-1;text-shadow:0 0 5px #ffc062,0 0 13px #ff8127}
 .sw-copy h1 i:last-child{left:64%;top:92%;font-size:.34em}
 .sw-copy i::before{content:"";position:absolute;right:46%;top:50%;width:4em;height:1.15em;transform-origin:right top;transform:rotate(-21deg);border-top:2px solid #ffce8b;border-radius:55%;filter:drop-shadow(0 0 4px orange);mask-image:linear-gradient(90deg,transparent,black)}
 .sw-copy i:last-child::before{transform:rotate(-16deg) scaleY(-1)}
-.sw-copy .sw-tag{font-size:1.76em;font-weight:600;letter-spacing:-.033em;line-height:1.28}
-.sw-copy .sw-desc{font-size:max(15px,1.22em);max-width:32.5em;line-height:1.5;margin-top:.48em}
+.sw-copy .sw-tag{font-size:max(17px,1.54em);font-weight:600;letter-spacing:-.012em;line-height:1.4;max-width:28em;text-wrap:balance}
+.sw-copy .sw-desc{font-size:max(16px,1.16em);max-width:31em;line-height:1.65;margin-top:.48em}
 .sw-actions{gap:1.55em;margin-top:1.9em;font-size:max(14px,1.2em);font-weight:600}
 .sw-actions a{background:#0f112a99;border-color:#dad4ffae;padding:1em 1.56em}
 .sw-actions .sw-start{background:linear-gradient(160deg,#ff8da5,#ec5294 32%,#b73ade 70%,#fa88ff);border-color:#ffaff433;box-shadow:0 0 25px #fc3db938;text-shadow:none}
@@ -36,6 +36,11 @@
 .sw-perks article{display:flex;align-items:center;gap:16px}
 .sw-perks h3{font-weight:bold}.sw-perks p{color:#c2b8d6;font-size:14px}
 :is(#features,#universes,#how-it-works,#hero-highlights){scroll-margin-top:105px}
+@media(min-width:941px) and (max-width:1160px){
+.sw-nav{font-size:14px;padding-inline:3%}
+.sw-pages{left:47%;gap:2vw}
+.sw-account a{padding-inline:1em}
+}
 @media(max-width:940px){
 .sw-nav button{display:block;background:none;border:0;color:white;padding:10px}
 #sw-links{display:none}
@@ -52,7 +57,6 @@
 .sw-hero{padding:125px 6% 108px 8%;background-position:91% center}
 .sw-hero::before{background:linear-gradient(180deg,#09062222,#08051bbd 42%,#09062191)}
 .sw-copy .sw-tag{font-size:clamp(19px,4.7vw,25px)}
-.sw-copy .sw-desc{font-size:15px}
 .sw-actions{align-items:stretch;flex-direction:column;gap:13px;max-width:315px}
 .sw-actions a{padding:16px 8px}
 .sw-account a{padding:.8em 1em}
@@ -64,4 +68,4 @@
 @keyframes sw-float{50%{transform:translateY(5px)}}
 }
 @media(min-width:941px) and (min-aspect-ratio:2/1){.sw-copy{font-size:max(10px,1.8vh)}}
-@media(max-width:680px){.sw-copy h1{font-size:5.46em}}
+@media(max-width:680px){.sw-copy h1{font-size:min(5.12em, 64px)}}
